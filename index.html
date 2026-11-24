@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rushang Gandhi | Software Engineer & Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Rushang Gandhi - Software Engineer with 1.5+ years of experience in Full-Stack Development using Node.js, React.js, Next.js, MySQL, REST APIs, and AWS EC2.">
+  <meta name="keywords" content="Rushang Gandhi, Software Engineer, Full Stack Developer, Node.js, Next.js, React.js, MySQL, REST APIs, AWS EC2, Nginx, PM2, Pune">
+  <meta name="author" content="Rushang Gandhi">
+
+  <!-- Open Graph / Meta -->
+  <meta property="og:title" content="Rushang Gandhi | Software Engineer Portfolio">
+  <meta property="og:description" content="Building scalable backend systems, robust REST APIs, and high-performance modern web applications.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts Preconnect & Inter / JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Core CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Ambient Glowing Background Orbs -->
+  <div class="ambient-glow" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Interactive Background Canvas Network -->
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <!-- Sticky Glassmorphism Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo" aria-label="Rushang Gandhi Home">
+        <div class="brand-badge">RG</div>
+        <div class="brand-text">Rushang<span>.dev</span></div>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#architecture" class="nav-link">Architecture</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Developer Terminal Modal Trigger -->
+        <button class="btn-icon btn-terminal-trigger trigger-terminal" title="Launch Developer Terminal (Press T or ⌘K)" aria-label="Open Terminal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="4 17 10 11 4 5"></polyline>
+            <line x1="12" y1="19" x2="20" y2="19"></line>
+          </svg>
+          <span class="badge-key">⌘K</span>
+        </button>
+
+        <!-- Theme Toggle (Dark / Light) -->
+        <button class="btn-icon" id="theme-toggle" title="Toggle Dark/Light Mode (Press M)" aria-label="Toggle Theme">
+          <!-- Icon injected by JS -->
+        </button>
+
+        <!-- Resume Modal Trigger -->
+        <button class="btn btn-outline btn-sm trigger-resume">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+            <polyline points="10 9 9 9 8 9"></polyline>
+          </svg>
+          Resume
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         Hero Section
+         ==================================================================== -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <!-- Availability Pill -->
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>Available for Full-Time Roles • Pune / Relocation Open</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Rushang Gandhi</span>
+          </h1>
+
+          <div class="hero-typing-wrap">
+            <span>Specialized as </span>
+            <span id="typewriter-text" class="gradient-text"></span>
+            <span class="typing-cursor"></span>
+          </div>
+
+          <p class="hero-bio">
+            Software Engineer with <strong>1.5+ years of experience</strong> in Full-Stack Development using <strong>Node.js, React.js, Next.js, MySQL, and REST APIs</strong>. Experienced in building scalable backend systems, integrating third-party APIs, automated WhatsApp engines, and deploying production services on <strong>AWS EC2 using Nginx and PM2</strong>.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+              Explore Projects
+            </a>
+
+            <button class="btn btn-secondary trigger-terminal">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="4 17 10 11 4 5"></polyline>
+                <line x1="12" y1="19" x2="20" y2="19"></line>
+              </svg>
+              Dev Console <span class="mono" style="font-size:0.75rem; opacity:0.8;">[T]</span>
+            </button>
+
+            <a href="#contact" class="btn btn-outline">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              Get in Touch
+            </a>
+          </div>
+
+          <div class="hero-social-links">
+            <a href="https://linkedin.com/in/rushang-gandhi" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+              </svg>
+              LinkedIn
+            </a>
+
+            <a href="https://github.com/RushangGandhi30" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+              </svg>
+              GitHub
+            </a>
+
+            <a href="mailto:rushangdgandhi@gmail.com" class="social-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              rushangdgandhi@gmail.com
+            </a>
+
+            <a href="https://wa.me/919510818340" target="_blank" rel="noopener noreferrer" class="social-pill" style="border-color: rgba(16, 185, 129, 0.4); color: var(--accent-emerald);">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.007c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.275.073.376-.044c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.099.824z"/>
+              </svg>
+              WhatsApp Me
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Visual Mockup Window -->
+        <div class="hero-visual">
+          <div class="code-mockup-window">
+            <div class="window-header">
+              <div class="window-dots">
+                <div class="dot dot-red"></div>
+                <div class="dot dot-yellow"></div>
+                <div class="dot dot-green"></div>
+              </div>
+              <div class="window-title">rushang@production-ec2: ~/backend</div>
+              <span class="window-tab">server.js</span>
+            </div>
+            <div class="window-body">
+              <div class="code-line"><span class="code-comment">// Scalable Microservice Core Architecture</span></div>
+              <div class="code-line"><span class="code-keyword">const</span> express = <span class="code-variable">require</span>(<span class="code-string">'express'</span>);</div>
+              <div class="code-line"><span class="code-keyword">const</span> { authenticateJWT, verifyRBAC } = <span class="code-variable">require</span>(<span class="code-string">'./middleware/auth'</span>);</div>
+              <div class="code-line"><span class="code-keyword">const</span> { baileysEngine } = <span class="code-variable">require</span>(<span class="code-string">'./services/whatsapp'</span>);</div>
+              <div class="code-line"><span class="code-keyword">const</span> db = <span class="code-variable">require</span>(<span class="code-string">'./config/database.pool'</span>);</div>
+              <div class="code-line">&nbsp;</div>
+              <div class="code-line"><span class="code-keyword">const</span> app = <span class="code-variable">express</span>();</div>
+              <div class="code-line"><span class="code-variable">app</span>.<span class="code-property">use</span>(express.json());</div>
+              <div class="code-line">&nbsp;</div>
+              <div class="code-line"><span class="code-comment">// High-throughput REST API with JWT RBAC</span></div>
+              <div class="code-line"><span class="code-variable">app</span>.<span class="code-property">post</span>(<span class="code-string">'/api/v1/shipments/dispatch'</span>, </div>
+              <div class="code-line">&nbsp;&nbsp;authenticateJWT, </div>
+              <div class="code-line">&nbsp;&nbsp;verifyRBAC([<span class="code-string">'ADMIN'</span>, <span class="code-string">'OPS_MANAGER'</span>]), </div>
+              <div class="code-line">&nbsp;&nbsp;<span class="code-keyword">async</span> (req, res) => {</div>
+              <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">const</span> { trackingNo, routeId } = req.body;</div>
+              <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">const</span> shipment = <span class="code-keyword">await</span> db.<span class="code-property">dispatchOrder</span>(trackingNo, routeId);</div>
+              <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">await</span> baileysEngine.<span class="code-property">notifyCustomer</span>(shipment);</div>
+              <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">return</span> res.<span class="code-property">status</span>(<span class="code-number">200</span>).<span class="code-property">json</span>({ success: <span class="code-keyword">true</span>, shipment });</div>
+              <div class="code-line">&nbsp;&nbsp;}</div>
+              <div class="code-line">);</div>
+            </div>
+          </div>
+
+          <!-- Floating Badge 1 -->
+          <div class="floating-badge floating-badge-1">
+            <div class="floating-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <div class="floating-text">
+              <div class="stat-val">55+ APIs</div>
+              <div class="stat-lbl">Engineered & Shipped</div>
+            </div>
+          </div>
+
+          <!-- Floating Badge 2 -->
+          <div class="floating-badge floating-badge-2">
+            <div class="floating-icon" style="background: rgba(16, 185, 129, 0.15); color: var(--accent-emerald);">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </div>
+            <div class="floating-text">
+              <div class="stat-val">AWS EC2 + PM2</div>
+              <div class="stat-lbl">99.9% Production Uptime</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Quick Stats Ribbon Bar
+         ==================================================================== -->
+    <section class="stats-bar-section" aria-label="Key Performance Metrics">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-number">1.5+</div>
+            <div class="stat-label">Years Experience</div>
+            <div class="stat-desc">Full-Stack & Backend Systems</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">55+</div>
+            <div class="stat-label">REST APIs Built</div>
+            <div class="stat-desc">Node.js, Express & .NET Core</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">4+</div>
+            <div class="stat-label">Flagship Platforms</div>
+            <div class="stat-desc">WhatsApp, CRM, Logistics & E-Commerce</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">99.9%</div>
+            <div class="stat-label">Uptime Reliability</div>
+            <div class="stat-desc">AWS EC2, Nginx Reverse Proxy, PM2</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         About & Engineering Philosophy
+         ==================================================================== -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Engineering Mindset</span>
+          <h2 class="section-title">Architecting Resilient Systems</h2>
+          <p class="section-subtitle">
+            I specialize in bridging high-throughput backend services with responsive modern frontends, building software that scales reliably under heavy workloads.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <h3>Turning complex business logic into performant, clean architecture.</h3>
+            <p>
+              Over the past 1.5+ years, I have engineered mission-critical enterprise systems at <strong>GeniaTEQ</strong>, including automated messaging engines, dynamic CRM pipelines, and real-time logistics portals. My development philosophy focuses on rigorous API design, data integrity, and pragmatic system monitoring.
+            </p>
+            <p>
+              I leverage modern tools like <strong>Docker, AWS EC2, Nginx, and PM2</strong> for bulletproof deployments, combined with <strong>AI-assisted acceleration (ChatGPT, Cursor AI, Antigravity)</strong> to maintain remarkable delivery speed without compromising security or code cleanliness.
+            </p>
+            <div style="margin-top: 1.5rem;">
+              <button class="btn btn-primary trigger-resume">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                View Full Resume
+              </button>
+            </div>
+          </div>
+
+          <div class="philosophy-grid">
+            <div class="philosophy-card">
+              <div class="philosophy-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="2" width="20" height="8" rx="2"></rect>
+                  <rect x="2" y="14" width="20" height="8" rx="2"></rect>
+                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                </svg>
+              </div>
+              <h4>Backend Resilience</h4>
+              <p>Designing modular Express.js & .NET Core RESTful services with connection pooling, structured validation, and error shielding.</p>
+            </div>
+
+            <div class="philosophy-card">
+              <div class="philosophy-icon" style="background: rgba(6, 182, 212, 0.15); color: var(--accent-cyan);">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <h4>Security-First</h4>
+              <p>Stateless JWT authentication paired with granular Role-Based Access Control (RBAC) to protect sensitive enterprise resources.</p>
+            </div>
+
+            <div class="philosophy-card">
+              <div class="philosophy-icon" style="background: rgba(16, 185, 129, 0.15); color: var(--accent-emerald);">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                </svg>
+              </div>
+              <h4>Cloud & Zero Downtime</h4>
+              <p>Deploying high-availability infrastructure on AWS EC2 with Nginx reverse proxying, gzip compression, and PM2 clustering.</p>
+            </div>
+
+            <div class="philosophy-card">
+              <div class="philosophy-icon" style="background: rgba(245, 158, 11, 0.15); color: var(--accent-amber);">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+              </div>
+              <h4>AI-Accelerated Velocity</h4>
+              <p>Harnessing Cursor AI, Antigravity, and LLMs for rapid code scaffolding, comprehensive test cases, and edge-case optimization.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         System Architecture Blueprint
+         ==================================================================== -->
+    <section id="architecture" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">System Design</span>
+          <h2 class="section-title">Production Architecture Blueprint</h2>
+          <p class="section-subtitle">
+            How I architect, secure, and deploy enterprise applications end-to-end. Click on any layer to inspect the design choices.
+          </p>
+        </div>
+
+        <div class="architecture-container">
+          <div class="architecture-flow" id="architecture-flow-container">
+            <!-- Injected by JS from portfolioData.architectureBlueprint -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Skills Arsenal Section
+         ==================================================================== -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Technical Matrix</span>
+          <h2 class="section-title">Skills & Technologies</h2>
+          <p class="section-subtitle">
+            Battle-tested technologies I utilize across production backends, databases, frontend applications, and cloud environments.
+          </p>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="skills-filter-bar">
+          <button class="filter-btn active" data-filter="all">All Tech</button>
+          <button class="filter-btn" data-filter="backend">Backend & APIs</button>
+          <button class="filter-btn" data-filter="frontend">Frontend & Web</button>
+          <button class="filter-btn" data-filter="database">Databases</button>
+          <button class="filter-btn" data-filter="authSecurity">Auth & Security</button>
+          <button class="filter-btn" data-filter="cloudDevops">Cloud & DevOps</button>
+          <button class="filter-btn" data-filter="toolsAi">Tools & AI</button>
+        </div>
+
+        <!-- Skills Grid Container -->
+        <div class="skills-grid" id="skills-container">
+          <!-- Dynamically populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Featured Projects Showcase
+         ==================================================================== -->
+    <section id="projects" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Portfolio Work</span>
+          <h2 class="section-title">Featured Production Projects</h2>
+          <p class="section-subtitle">
+            Enterprise platforms and scalable consumer applications engineered for real-world impact.
+          </p>
+        </div>
+
+        <!-- Project Filter Buttons -->
+        <div class="projects-filter-bar skills-filter-bar" style="margin-bottom: 2.5rem;">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="backend-automation">Backend & Automation</button>
+          <button class="filter-btn" data-filter="fullstack">Enterprise SaaS</button>
+          <button class="filter-btn" data-filter="personal-fullstack">Cloud & E-Commerce</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid" id="projects-container">
+          <!-- Dynamically populated by JS from portfolioData.projects -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Work Experience Timeline
+         ==================================================================== -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Career Milestones</span>
+          <h2 class="section-title">Work Experience</h2>
+          <p class="section-subtitle">
+            Professional track record of building production software and driving engineering excellence.
+          </p>
+        </div>
+
+        <div class="timeline-wrap" id="experience-timeline-container">
+          <!-- Dynamically populated by JS from portfolioData.experience -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Education & Certifications
+         ==================================================================== -->
+    <section id="education" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Credentials</span>
+          <h2 class="section-title">Education & Certifications</h2>
+          <p class="section-subtitle">
+            Academic foundation in computer engineering complemented by verified technical certifications.
+          </p>
+        </div>
+
+        <div class="credentials-grid">
+          <div class="credentials-column">
+            <h3>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--accent-cyan);">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              Academic Education
+            </h3>
+            <div id="education-container">
+              <!-- Dynamically populated by JS -->
+            </div>
+          </div>
+
+          <div class="credentials-column">
+            <h3>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--accent-indigo);">
+                <circle cx="12" cy="8" r="7"></circle>
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+              </svg>
+              Industry Certifications
+            </h3>
+            <div id="certifications-container">
+              <!-- Dynamically populated by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Contact & Hire Me Section
+         ==================================================================== -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's Build Something Exceptional</h2>
+          <p class="section-subtitle">
+            Whether you are looking to hire a dedicated Software Engineer, scale your backend APIs, or discuss an innovative venture, I'd love to connect.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Channels Info -->
+          <div class="contact-info-panel">
+            <div class="contact-card-item">
+              <div class="contact-left">
+                <div class="contact-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">Email Address</div>
+                  <a href="mailto:rushangdgandhi@gmail.com" class="contact-value">rushangdgandhi@gmail.com</a>
+                </div>
+              </div>
+              <button class="btn-copy copy-trigger" data-copy="rushangdgandhi@gmail.com">Copy</button>
+            </div>
+
+            <div class="contact-card-item">
+              <div class="contact-left">
+                <div class="contact-icon" style="background: rgba(16, 185, 129, 0.15); color: var(--accent-emerald);">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">Phone / WhatsApp</div>
+                  <a href="tel:+919510818340" class="contact-value">+91 9510818340</a>
+                </div>
+              </div>
+              <button class="btn-copy copy-trigger" data-copy="+919510818340">Copy</button>
+            </div>
+
+            <div class="contact-card-item">
+              <div class="contact-left">
+                <div class="contact-icon" style="background: rgba(99, 102, 241, 0.15); color: var(--accent-indigo);">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">LinkedIn Profile</div>
+                  <a href="https://linkedin.com/in/rushang-gandhi" target="_blank" rel="noopener noreferrer" class="contact-value">linkedin.com/in/rushang-gandhi</a>
+                </div>
+              </div>
+              <a href="https://linkedin.com/in/rushang-gandhi" target="_blank" rel="noopener noreferrer" class="btn-copy">Open ↗</a>
+            </div>
+
+            <div class="contact-card-item">
+              <div class="contact-left">
+                <div class="contact-icon" style="background: rgba(255, 255, 255, 0.1); color: var(--text-primary);">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">GitHub Repository</div>
+                  <a href="https://github.com/RushangGandhi30" target="_blank" rel="noopener noreferrer" class="contact-value">github.com/RushangGandhi30</a>
+                </div>
+              </div>
+              <a href="https://github.com/RushangGandhi30" target="_blank" rel="noopener noreferrer" class="btn-copy">Open ↗</a>
+            </div>
+
+            <div class="contact-card-item">
+              <div class="contact-left">
+                <div class="contact-icon" style="background: rgba(245, 158, 11, 0.15); color: var(--accent-amber);">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">Current Location</div>
+                  <span class="contact-value">Pune, Maharashtra, India</span>
+                </div>
+              </div>
+              <span class="btn-copy" style="cursor: default;">Relocation Open</span>
+            </div>
+          </div>
+
+          <!-- Contact Form Panel -->
+          <div class="contact-form-panel">
+            <h3 style="font-size: 1.4rem; margin-bottom: 0.5rem;">Send a Direct Message</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1.5rem;">
+              Fill out this quick form to initiate an instant email conversation directly with Rushang.
+            </p>
+
+            <form id="contact-form">
+              <div class="form-group">
+                <label class="form-label" for="form-name">Your Full Name *</label>
+                <input type="text" id="form-name" class="form-input" placeholder="e.g. John Doe / Tech Recruiter" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="form-email">Your Work Email *</label>
+                <input type="email" id="form-email" class="form-input" placeholder="e.g. name@company.com" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="form-subject">Subject / Inquiry Type *</label>
+                <select id="form-subject" class="form-select" required>
+                  <option value="Software Engineer Full-Time Opportunity">Software Engineer Opportunity (Full-Time)</option>
+                  <option value="Backend / Full-Stack Project Inquiry">Backend / Full-Stack Project Inquiry</option>
+                  <option value="Contract / Freelance Engineering">Contract / Freelance Engineering</option>
+                  <option value="General Technical Discussion">General Technical Discussion</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="form-message">Message Details *</label>
+                <textarea id="form-message" class="form-textarea" placeholder="Tell me about your team, tech stack, requirements, or what you'd like to build together..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+                Send Message via Mail Client
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       Footer
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="brand-logo">
+          <div class="brand-badge">RG</div>
+          <div class="brand-text">Rushang Gandhi • <span>Software Engineer</span></div>
+        </div>
+
+        <div style="display: flex; gap: 1rem; align-items: center;">
+          <a href="https://github.com/RushangGandhi30" target="_blank" rel="noopener noreferrer" class="btn-icon" aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/rushang-gandhi" target="_blank" rel="noopener noreferrer" class="btn-icon" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          </a>
+          <button class="btn-icon trigger-terminal" title="Launch Developer Terminal" aria-label="Terminal">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Rushang Gandhi. Built with modern web standards, zero bloat & precision.</div>
+        <div>Pune, Maharashtra • +91 9510818340 • rushangdgandhi@gmail.com</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====================================================================
+       Floating Back to Top Button
+       ==================================================================== -->
+  <button id="back-to-top" class="back-to-top" aria-label="Scroll back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <line x1="12" y1="19" x2="12" y2="5"></line>
+      <polyline points="5 12 12 5 19 12"></polyline>
+    </svg>
+  </button>
+
+  <!-- ====================================================================
+       Developer Terminal Modal Window [⌘K / T]
+       ==================================================================== -->
+  <div class="modal-overlay terminal-modal" id="terminal-modal" role="dialog" aria-modal="true" aria-label="Developer Console">
+    <div class="modal-container">
+      <div class="terminal-header">
+        <div class="window-dots">
+          <div class="dot dot-red modal-close" style="cursor: pointer;" title="Close Terminal"></div>
+          <div class="dot dot-yellow"></div>
+          <div class="dot dot-green"></div>
+        </div>
+        <div class="window-title">rushang@engineer-macbook: ~ (zsh)</div>
+        <button class="modal-close" style="color: #94a3b8; font-size: 1.25rem;">&times;</button>
+      </div>
+
+      <div class="terminal-screen" id="terminal-screen">
+        <div class="terminal-output" id="terminal-output">
+          <div class="terminal-line accent">Welcome to Rushang Gandhi's Interactive Developer Console v2.4.0</div>
+          <div class="terminal-line info">Type <span style="color:#34d399; font-weight:bold;">'help'</span> to see all commands, or try <span style="color:#fbbf24; font-weight:bold;">'skills'</span>, <span style="color:#38bdf8; font-weight:bold;">'projects'</span>, <span style="color:#a855f7; font-weight:bold;">'sudo hire'</span>.</div>
+          <div class="terminal-line">&nbsp;</div>
+        </div>
+
+        <div class="terminal-input-row">
+          <span class="terminal-prompt">rushang@dev:~$</span>
+          <input type="text" id="terminal-input" class="terminal-input" autocomplete="off" spellcheck="false" placeholder="Type a command (e.g. help, skills, sudo hire)...">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       Project Deep-Dive Details Modal
+       ==================================================================== -->
+  <div class="modal-overlay" id="project-detail-modal" role="dialog" aria-modal="true" aria-label="Project Details">
+    <div class="modal-container">
+      <div class="modal-header">
+        <span class="window-title" style="color: var(--accent-cyan); font-weight: 700;">SYSTEM DEEP-DIVE</span>
+        <button class="modal-close">&times;</button>
+      </div>
+      <div class="modal-body" id="project-detail-content">
+        <!-- Dynamically injected by window.openProjectModal -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       Resume Print & Viewer Modal
+       ==================================================================== -->
+  <div class="modal-overlay resume-modal" id="resume-modal" role="dialog" aria-modal="true" aria-label="Resume Document">
+    <div class="modal-container">
+      <div class="modal-header">
+        <span class="window-title">Rushang Gandhi — Curriculum Vitae</span>
+        <div style="display: flex; gap: 0.75rem; align-items: center;">
+          <button class="btn btn-primary btn-sm" onclick="window.print()">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+            Print / Save PDF
+          </button>
+          <button class="modal-close">&times;</button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="resume-paper">
+          <div style="text-align: center; margin-bottom: 1.5rem;">
+            <h1>RUSHANG GANDHI</h1>
+            <p style="font-weight: 500; font-size: 0.95rem; margin-top: 0.25rem;">
+              +91 9510818340 &bull; Pune, Maharashtra
+            </p>
+            <p style="margin-top: 0.25rem; font-size: 0.9rem;">
+              <a href="mailto:rushangdgandhi@gmail.com">rushangdgandhi@gmail.com</a> &bull; 
+              <a href="https://linkedin.com/in/rushang-gandhi" target="_blank">linkedin.com/in/rushang-gandhi</a> &bull; 
+              <a href="https://github.com/RushangGandhi30" target="_blank">github.com/RushangGandhi30</a>
+            </p>
+          </div>
+
+          <h2>OBJECTIVE</h2>
+          <p>
+            Software Engineer with 1.5 years of experience in Full-Stack Development using Node.js, React.js, Next.js, MySQL, and REST APIs. Experienced in building scalable backend systems, integrating third-party APIs, and deploying applications on AWS EC2 using Nginx and PM2.
+          </p>
+
+          <h2>TECHNICAL SKILLS</h2>
+          <p><strong>Languages:</strong> JavaScript, TypeScript, SQL, C#</p>
+          <p><strong>Backend:</strong> Node.js, Express.js, .NET Core, REST APIs</p>
+          <p><strong>Frontend:</strong> Next.js, React.js, Angular, HTML, CSS</p>
+          <p><strong>Database:</strong> MySQL, MS SQL Server, MongoDB</p>
+          <p><strong>Auth & Security:</strong> JWT Authentication, Role-Based Access Control (RBAC)</p>
+          <p><strong>Cloud & DevOps:</strong> AWS EC2, Nginx, IIS, Linux (Ubuntu), PM2</p>
+          <p><strong>Tools:</strong> Git, GitHub, Postman, VS Code, Cursor AI</p>
+          <p><strong>Others:</strong> Automation, API Integration</p>
+          <p><strong>AI Tools:</strong> ChatGPT, Antigravity</p>
+
+          <h2>WORK EXPERIENCE</h2>
+          <div style="display: flex; justify-content: space-between; font-weight: 700; margin-top: 0.5rem;">
+            <span>Software Engineer &bull; GeniaTEQ Pvt Ltd</span>
+            <span>Sept 2024 &ndash; Jan 2026 | Pune, Maharashtra</span>
+          </div>
+
+          <div style="margin-top: 0.75rem;">
+            <p><strong>Project 1: Wish Karo &ndash; WhatsApp Automation & Template App</strong></p>
+            <p style="font-style: italic; font-size: 0.85rem; color: #555;">Tech Stack: Node.js, Express.js, Baileys API, MySQL, React Native</p>
+            <ul style="margin-left: 1.25rem; margin-top: 0.35rem;">
+              <li>Developed a template-based mobile application for personal, professional, and festival messaging.</li>
+              <li>Implemented frame-based dynamic customization for business name, website, and contact details.</li>
+              <li>Developed and integrated more than 30 REST APIs for mobile application features.</li>
+              <li>Integrated WhatsApp automation using Baileys API for scheduled and bulk message delivery.</li>
+              <li>Built occasion-based scheduling system for automatic message sending on user-selected dates.</li>
+              <li>Utilized AI-assisted development tools (ChatGPT, Cursor AI, and Antigravity) for code generation, debugging, API development, and code optimization.</li>
+            </ul>
+          </div>
+
+          <div style="margin-top: 0.75rem;">
+            <p><strong>Project 2: CRM Portal &ndash; Lead Management System</strong></p>
+            <p style="font-style: italic; font-size: 0.85rem; color: #555;">Tech Stack: Node.js, Express.js, MySQL, Next.js, JWT Authentication, IIS</p>
+            <ul style="margin-left: 1.25rem; margin-top: 0.35rem;">
+              <li>Implemented secure authentication and authorization using JWT.</li>
+              <li>Developed REST APIs for lead management, authentication, and follow-up tracking.</li>
+              <li>Built internal comment and follow-up system for sales teams.</li>
+              <li>Designed REST APIs for lead creation, status updates, and activity tracking.</li>
+            </ul>
+          </div>
+
+          <div style="margin-top: 0.75rem;">
+            <p><strong>Project 3: Courier Management Platform</strong></p>
+            <p style="font-style: italic; font-size: 0.85rem; color: #555;">Tech Stack: Node.js, Express.js, MySQL, Next.js, IIS</p>
+            <ul style="margin-left: 1.25rem; margin-top: 0.35rem;">
+              <li>Developed 25+ REST APIs for shipment booking, tracking, and real-time delivery management.</li>
+              <li>Implemented authentication, authorization, and role-based access control.</li>
+              <li>Built admin and operations modules for real-time shipment monitoring.</li>
+            </ul>
+          </div>
+
+          <div style="display: flex; justify-content: space-between; font-weight: 700; margin-top: 1.25rem;">
+            <span>Full-Stack Developer &bull; Skyttus Pvt Ltd</span>
+            <span>Jan 2023 &ndash; Apr 2023 | Valsad, Gujarat</span>
+          </div>
+          <div style="margin-top: 0.35rem;">
+            <p><strong>Project: Project Management System</strong></p>
+            <p style="font-style: italic; font-size: 0.85rem; color: #555;">Tech Stack: .NET Core, MS SQL Server, Angular</p>
+            <ul style="margin-left: 1.25rem; margin-top: 0.35rem;">
+              <li>Designed a system to manage software projects, tasks, and assigned resources.</li>
+              <li>Implemented project planning and resource allocation features.</li>
+              <li>Enabled forecasting of project delivery timelines and cost constraints.</li>
+            </ul>
+          </div>
+
+          <div style="display: flex; justify-content: space-between; font-weight: 700; margin-top: 1.25rem;">
+            <span>Backend Developer &bull; iSyncEvolution Pvt Ltd</span>
+            <span>May 2022 &ndash; Jun 2022 | Ahmedabad, Gujarat</span>
+          </div>
+          <div style="margin-top: 0.35rem;">
+            <p><strong>Project: Homebolt WebAPI</strong></p>
+            <p style="font-style: italic; font-size: 0.85rem; color: #555;">Tech Stack: Node.js, MySQL</p>
+            <ul style="margin-left: 1.25rem; margin-top: 0.35rem;">
+              <li>Developed RESTful APIs to deliver dynamic data to frontend applications.</li>
+              <li>Built APIs for fetching menus, submenus, blogs, and banners from database.</li>
+              <li>Enabled frontend UI rendering based entirely on API-driven content.</li>
+            </ul>
+          </div>
+
+          <h2>PERSONAL PROJECT</h2>
+          <div style="margin-top: 0.5rem;">
+            <p><strong>Grocery E-Commerce Platform</strong></p>
+            <p style="font-style: italic; font-size: 0.85rem; color: #555;">Tech Stack: Next.js, Node.js, Express.js, MySQL, Razorpay, AWS EC2, Nginx, PM2</p>
+            <ul style="margin-left: 1.25rem; margin-top: 0.35rem;">
+              <li>Built a full-stack grocery e-commerce platform with a responsive and user-friendly interface.</li>
+              <li>Developed OTP-based user registration and authentication functionality.</li>
+              <li>Integrated Razorpay payment gateway for secure online transactions.</li>
+              <li>Implemented product catalog, shopping cart, order placement, and real-time order tracking features.</li>
+              <li>Designed and developed role-based dashboards for Administrators, Customers, and Delivery Personnel.</li>
+              <li>Deployed the application on AWS EC2 using Nginx and PM2.</li>
+            </ul>
+          </div>
+
+          <h2>CERTIFICATION</h2>
+          <ul style="margin-left: 1.25rem; margin-top: 0.5rem;">
+            <li>Full Stack Developer &ndash; Beyond Engineering Designs, Pune (May 2024)</li>
+            <li>SQL (Basic) Certification &ndash; HackerRank (Jan 2024)</li>
+          </ul>
+
+          <h2>EDUCATION</h2>
+          <div style="display: flex; justify-content: space-between; margin-top: 0.5rem;">
+            <span><strong>Bachelor of Computer Engineering</strong>, Charotar University</span>
+            <span>2019 &ndash; 2023</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "name": "rushang-gandhi-portfolio",
+  "version": "1.0.0",
+  "description": "Modern Portfolio Website for Rushang Gandhi - Software Engineer & Full-Stack Developer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "serve": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "full-stack",
+    "software-engineer",
+    "nodejs",
+    "react",
+    "nextjs",
+    "aws-ec2",
+    "rest-api"
+  ],
+  "author": "Rushang Gandhi <rushangdgandhi@gmail.com>",
+  "license": "MIT"
+}
