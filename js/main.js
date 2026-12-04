@@ -532,16 +532,29 @@ function renderCredentials() {
   const eduContainer = document.getElementById('education-container');
 
   if (certContainer) {
-    certContainer.innerHTML = portfolioData.certifications.map(c => `
-      <div class="credential-card">
-        <div class="credential-head">
-          <h4 class="credential-title">${c.name}</h4>
-          <span class="credential-date">${c.date}</span>
+    certContainer.innerHTML = portfolioData.certifications.map((c, idx) => {
+      const hasAction = Boolean(c.fileUrl || c.verifyUrl);
+      const interactiveAttrs = hasAction
+        ? `role="button" tabindex="0" onclick="openCertificateModal(${idx})" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCertificateModal(${idx});}"`
+        : '';
+
+      return `
+        <div class="credential-card ${hasAction ? 'credential-card--interactive' : ''}" ${interactiveAttrs}>
+          <div class="credential-head">
+            <h4 class="credential-title">${c.name}</h4>
+            <span class="credential-date">${c.date}</span>
+          </div>
+          <div class="credential-org">${c.issuer}</div>
+          <p class="credential-desc">${c.description}</p>
+          ${hasAction ? `
+            <div class="credential-footer">
+              <span class="credential-id">${c.credentialId ? `ID: ${c.credentialId}` : 'Verified Credential'}</span>
+              <span class="credential-action">View Certificate &rarr;</span>
+            </div>
+          ` : ''}
         </div>
-        <div class="credential-org">${c.issuer}</div>
-        <p class="credential-desc">${c.description}</p>
-      </div>
-    `).join('');
+      `;
+    }).join('');
   }
 
   if (eduContainer) {
@@ -781,6 +794,46 @@ function openResumeModal() {
     document.body.style.overflow = 'hidden';
   }
 }
+
+window.openCertificateModal = function(certIndex) {
+  const cert = portfolioData.certifications[certIndex];
+  if (!cert || (!cert.fileUrl && !cert.verifyUrl)) return;
+
+  const modal = document.getElementById('certificate-modal');
+  const content = document.getElementById('certificate-modal-content');
+  if (!modal || !content) return;
+
+  content.innerHTML = `
+    <div class="certificate-meta">
+      <div>
+        <h2 style="font-size: 1.5rem; margin-bottom: 0.25rem;">${cert.name}</h2>
+        <p style="color: var(--accent-cyan); font-weight: 600; font-size: 0.95rem;">
+          ${cert.issuer} &bull; ${cert.date}${cert.credentialId ? ` &bull; ID: ${cert.credentialId}` : ''}
+        </p>
+      </div>
+      <div class="certificate-actions">
+        ${cert.fileUrl ? `
+          <a href="${cert.fileUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+            Open PDF &nearr;
+          </a>
+        ` : ''}
+        ${cert.verifyUrl ? `
+          <a href="${cert.verifyUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+            Verify Online &nearr;
+          </a>
+        ` : ''}
+      </div>
+    </div>
+    ${cert.fileUrl ? `
+      <div class="certificate-preview-wrap">
+        <iframe src="${cert.fileUrl}#view=FitH" title="${cert.name}" class="certificate-preview-frame"></iframe>
+      </div>
+    ` : ''}
+  `;
+
+  modal.classList.add('active');
+  document.body.style.overflow = 'hidden';
+};
 
 // ==========================================================================
 // Contact Form & Mailto Generator

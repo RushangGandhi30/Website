@@ -64,7 +64,7 @@ Double-click `index.html` or open it with any web browser (Chrome, Firefox, Edge
 
 7. **Career Timeline & Credentials**:
    - Detailed timeline for **GeniaTEQ Pvt Ltd**, **Skyttus Pvt Ltd**, and **iSyncEvolution Pvt Ltd**.
-   - Highlights for education (*Bachelor of Computer Engineering, Charotar University*) and certifications (*Full Stack Developer - Beyond Engineering Designs*, *SQL Basic - HackerRank*).
+   - Highlights for education (*Bachelor of Computer Engineering, Charotar University*) and certifications (*IIT Patna Advanced Certification in Cloud Computing & DevOps - Ethans Tech (Pursuing)*, *Full Stack Developer - Beyond Engineering Designs*, *SQL Basic - HackerRank*).
 
 8. **Contact & Direct Actions**:
    - 1-click clipboard copy for Email (`rushangdgandhi@gmail.com`) and Phone (`+91 9510818340`) with instant toast alerts.
@@ -128,5 +128,5 @@ pm2 start server.js --name "rushang-portfolio"
 - **Location:** Pune, Maharashtra, India
 - **Phone:** +91 9510818340
 - **Email:** [rushangdgandhi@gmail.com](mailto:rushangdgandhi@gmail.com)
-- **LinkedIn:** [linkedin.com/in/rushang-gandhi](https://linkedin.com/in/rushang-gandhi)
-- **GitHub:** [github.com/RushangGandhi30](https://github.com/RushangGandhi30)
+- **LinkedIn:** [linkedin.com/in/rushang-gandhi-5872b6352](https://www.linkedin.com/in/rushang-gandhi-5872b6352/)
+- **GitHub:** [github.com/rushang-gandhi](https://github.com/rushang-gandhi)

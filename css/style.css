@@ -1316,18 +1316,24 @@ section {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
+  gap: 1rem;
   margin-bottom: 0.5rem;
 }
 
 .credential-title {
   font-size: 1.1rem;
   font-weight: 700;
+  flex: 1;
+  min-width: 0;
 }
 
 .credential-date {
   font-family: var(--font-mono);
   font-size: 0.8rem;
   color: var(--accent-cyan);
+  white-space: nowrap;
+  flex-shrink: 0;
+  padding-top: 0.15rem;
 }
 
 .credential-org {
@@ -1341,6 +1347,76 @@ section {
   font-size: 0.85rem;
   color: var(--text-muted);
   line-height: 1.5;
+}
+
+.credential-card--interactive {
+  cursor: pointer;
+}
+
+.credential-card--interactive:focus-visible {
+  outline: 2px solid var(--accent-cyan);
+  outline-offset: 2px;
+}
+
+.credential-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 0.9rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.credential-id {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.credential-action {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--accent-cyan);
+  transition: transform var(--transition-fast);
+}
+
+.credential-card--interactive:hover .credential-action {
+  transform: translateX(3px);
+}
+
+.certificate-modal .modal-container {
+  max-width: 920px;
+}
+
+.certificate-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.certificate-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.certificate-preview-wrap {
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--bg-secondary);
+}
+
+.certificate-preview-frame {
+  width: 100%;
+  height: 68vh;
+  min-height: 460px;
+  border: none;
+  display: block;
 }
 
 /* ==========================================================================

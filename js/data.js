@@ -9,10 +9,10 @@ const portfolioData = {
     phone: "+91 9510818340",
     phoneClean: "919510818340",
     email: "rushangdgandhi@gmail.com",
-    linkedin: "https://linkedin.com/in/rushang-gandhi",
-    linkedinUsername: "rushang-gandhi",
-    github: "https://github.com/RushangGandhi30",
-    githubUsername: "RushangGandhi30",
+    linkedin: "https://www.linkedin.com/in/rushang-gandhi-5872b6352/",
+    linkedinUsername: "rushang-gandhi-5872b6352",
+    github: "https://github.com/rushang-gandhi",
+    githubUsername: "rushang-gandhi",
     whatsapp: "https://wa.me/919510818340",
     status: "Open to Software Engineering Opportunities",
     availability: "Immediate / Notice Period Available",
@@ -266,10 +266,19 @@ const portfolioData = {
 
   certifications: [
     {
+      name: "IIT Patna Advanced Certification in Cloud Computing & DevOps",
+      issuer: "Ethans Tech",
+      date: "Pursuing",
+      icon: "cloud",
+      description: "Currently pursuing an advanced program in Cloud Computing & DevOps covering cloud architecture, CI/CD pipelines, containerization, and production infrastructure."
+    },
+    {
       name: "Full Stack Developer Certification",
       issuer: "Beyond Engineering Designs, Pune",
       date: "May 2024",
       icon: "award",
+      credentialId: "BE202406-0014",
+      fileUrl: "assets/certificates/full-stack-developer-beyond-engineering.pdf",
       description: "Rigorous full-stack engineering certification covering modern JavaScript, Node.js backend systems, React frontend architecture, database design, and cloud deployments."
     },
     {
@@ -277,6 +286,9 @@ const portfolioData = {
       issuer: "HackerRank",
       date: "Jan 2024",
       icon: "database",
+      credentialId: "C5F462085DF3",
+      fileUrl: "assets/certificates/sql-basic-hackerrank.pdf",
+      verifyUrl: "https://www.hackerrank.com/certificates/c5f462085df3",
       description: "Validated proficiency in relational database queries, complex joins, subqueries, indexing principles, and data aggregation."
     }
   ],
